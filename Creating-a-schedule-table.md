@@ -1,6 +1,6 @@
 Shoryuken::Later does not attempt to create any DynamoDB tables for you.
 
-To create a schedule table you can use the [aws-sdk-ruby](https://github.com/aws/aws-sdk-ruby):
+To create a schedule table you can use the [aws-sdk-ruby](https://github.com/aws/aws-sdk-ruby) gem:
 
 ```ruby
 # create a table (25 read and 25 write capacity units)
