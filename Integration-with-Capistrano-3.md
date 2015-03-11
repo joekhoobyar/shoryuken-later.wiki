@@ -1,3 +1,5 @@
+The following snippet assumes that you are already using [capistrano-shoryuken](https://github.com/joekhoobyar/capistrano-shoryuken).
+
 Drop this code into a new file named `lib/capistrano/tasks/shoryuken-later.cap`
 
 ```ruby
