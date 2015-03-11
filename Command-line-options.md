@@ -1,12 +1,12 @@
 ```bash
 shoryuken-later --help
 
-shoryuken [options]
+shoryuken-later [options]
     -d, --daemon                     Daemonize process
     -t, --table TABLE...             Table to process
     -r, --require [PATH|DIR]         Location of the worker
     -C, --config PATH                Path to YAML config file
-    -R, --rails                      Attempts to load the containing Rails project
+    -R, --rails                      Load Rails
     -L, --logfile PATH               Path to writable logfile
     -P, --pidfile PATH               Path to pidfile
     -v, --verbose                    Print more verbose output
