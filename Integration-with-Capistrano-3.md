@@ -1,4 +1,4 @@
-Drop the following into your `lib/capistrano/tasks` folder and name it `shoryuken-later.cap`:
+Drop this code into a new file named `lib/capistrano/tasks/shoryuken-later.cap`
 
 ```ruby
 # lib/capistrano/tasks/shoryuken-later.cap
