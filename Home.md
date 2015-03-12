@@ -1,4 +1,6 @@
-Welcome to the shoryuken-later wiki!
+#shoryuken-later
+
+A scheduling plugin for Shoryuken that uses Dynamo DB to delay messages arbitrarily far into the future.
 
 * [[Command-line options]]
 * [[Creating a schedule table]]
