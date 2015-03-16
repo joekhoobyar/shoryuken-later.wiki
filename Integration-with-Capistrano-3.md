@@ -32,7 +32,7 @@ namespace :'shoryuken-later' do
     on roles(:app) do
       within release_path do
         pid_file = File.join(shared_path, 'tmp/pids/shoryuken-later.pid')
-        execute :kill, '$(', :cat, pid_file, ')' if test('[', '-f', pid_file, ']')
+        execute :kill, '$(', :cat, pid_file, ')', '||', 'true' if test('[', '-f', pid_file, ']')
       end
     end
   end
